@@ -1,0 +1,17 @@
+* text=auto
+
+.gitattributes text export-ignore
+.gitignore     text export-ignore
+
+*.css text diff=css
+*.go text diff=golang
+*.html text diff=html
+*.icns binary
+*.ico binary
+*.md text diff=markdown
+*.mod text eol=lf
+*.png binary
+*.sh diff=bash
+*.sum text eol=lf
+*.svg binary
+*.ttf binary
